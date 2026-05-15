@@ -1,0 +1,54 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Xcode user data
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+*.moved-aside
+*.xccheckout
+
+# SwiftPM / local builds
+.build/
+.swiftpm/
+Packages/**/.build/
+
+# Derived data and build output
+DerivedData/
+build/
+Build/
+
+# Archives and export artifacts
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+ExportOptions.plist
+exportOptions.plist
+
+# Fastlane / tooling logs
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+/tmp/xcodebuild_logs/
+
+# App secrets and local env files
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
+*.cer
+*.certSigningRequest
+*.key
+
+# Codemagic/local CI
+codemagic-*.log
+CM_EXPORT_DIR/
+
+# Other local projects kept outside this app release
+RBTForm/
+RoobLeague app/
